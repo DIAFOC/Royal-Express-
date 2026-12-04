@@ -1,6 +1,6 @@
 -- ============================================================================
 -- LogistiXpress · Semilla de demostración
--- Reinicia los datos del PoC y crea un día operativo reproducible:
+-- Reinicia los datos y crea un día operativo reproducible:
 --   · 14 pedidos (9 pendientes de ruta, 2 en ruta, 3 con historial)
 --   · 1 ruta histórica completada con una entrega fallida
 --   · 1 ruta planificada para despachar desde el dashboard
